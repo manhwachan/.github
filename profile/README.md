@@ -25,8 +25,7 @@ Mihon's layout to start with, a Mangazone style, a Webtoon style, or one you put
 
 <img src="./recap.webp" alt="Your year as a story: five pages of the recap." width="100%"/>
 
-Your past month, 3 months or year as a story, with your number one, your habits and a trading card of your top series. The
-pictures show the new design, which comes with version 1.0.2.8.
+Your past month, 3 months or year as a story, with your number one, your habits and a trading card of your top series.
 
 <a href="https://github.com/manhwachan/manhwachan/releases/latest"><img src="./get.webp" alt="Get the app" width="100%"/></a>
 
